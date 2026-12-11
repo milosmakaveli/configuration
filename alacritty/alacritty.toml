@@ -1,0 +1,107 @@
+# ==============================================================================
+# ALACRITTY CONFIGURATION
+# Location: ~/.config/alacritty/alacritty.toml
+# ==============================================================================
+
+[general]
+live_config_reload = true
+
+# ------------------------------------------------------------------------------
+# WINDOW CONFIGURATION (Includes 97% Background Opacity)
+# ------------------------------------------------------------------------------
+[window]
+opacity = 0.97
+
+# ------------------------------------------------------------------------------
+# FONT CONFIGURATION
+# ------------------------------------------------------------------------------
+[font]
+size = 12.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font Mono"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font Mono"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font Mono"
+style = "Italic"
+
+[font.bold_italic]
+family = "JetBrainsMono Nerd Font Mono"
+style = "Bold Italic"
+
+# ------------------------------------------------------------------------------
+# COLOR SCHEME: Rosé Pine (Modified with Pure Black Background)
+# ------------------------------------------------------------------------------
+[colors.primary]
+background = "#000000"
+foreground = "#e0def4"
+dim_foreground = "#908caa"
+bright_foreground = "#e0def4"
+
+[colors.cursor]
+text = "#000000"
+cursor = "#524f67"
+
+[colors.vi_mode_cursor]
+text = "#000000"
+cursor = "#524f67"
+
+[colors.selection]
+text = "#e0def4"
+background = "#403d52"
+
+[colors.search.matches]
+foreground = "#908caa"
+background = "#26233a"
+
+[colors.search.focused_match]
+foreground = "#000000"
+background = "#ebbcba"
+
+[colors.hints.start]
+foreground = "#908caa"
+background = "#1f1d2e"
+
+[colors.hints.end]
+foreground = "#6e6a86"
+background = "#1f1d2e"
+
+# Normal colors
+[colors.normal]
+black = "#26233a"
+red = "#ebbcba"
+green = "#31748f"
+yellow = "#f6c177"
+blue = "#9ccfd8"
+magenta = "#c4a7e7"
+cyan = "#eb6f92"
+white = "#e0def4"
+
+# Bright colors
+[colors.bright]
+black = "#6e6a86"
+red = "#ebbcba"
+green = "#31748f"
+yellow = "#f6c177"
+blue = "#9ccfd8"
+magenta = "#c4a7e7"
+cyan = "#eb6f92"
+white = "#e0def4"
+
+# Dim colors
+[colors.dim]
+black = "#26233a"
+red = "#ebbcba"
+green = "#31748f"
+yellow = "#f6c177"
+blue = "#9ccfd8"
+magenta = "#c4a7e7"
+cyan = "#eb6f92"
+white = "#e0def4"
+
+
